@@ -1,0 +1,202 @@
+canonical_identifier: bkk:krp/KR6j0732/v1
+canonical_location: https://kanripo.org/bkk/KR6j0732/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛頂尊勝陀羅尼經教跡義記
+  identifiers:
+    alt_id:
+    - T39n1803
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T39/T39n1803.xml
+    old_id: T39n1803
+  edition:
+    short: bkk
+editions:
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0732_000.yaml, hash: 'sha256:dd098f4099bb5354102dc9802b1ede6bc480b2151a798f3cd97c5709ae80e877'}
+  - {seq: 1, filename: KR6j0732_001.yaml, hash: 'sha256:1efeb279fc6562559a00802336b8d641006415cbc82efb2a069ed655f767dfd5'}
+  - {seq: 2, filename: KR6j0732_002.yaml, hash: 'sha256:04d49782a70c47407bc67436c22034fb10596f87da5187bac064054cae886153'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0732_000.markers.yaml, hash: 'sha256:86f390f8a07b1d6a832e98c69e8079508f77f716562254f0d3a2d200fb18d107'}
+  - {seq: 1, role: markers, filename: assets/KR6j0732_001.markers.yaml, hash: 'sha256:eaee1484547a91473ac1e4668475519b2ecb64b11fa1960ba92d87ed81566146'}
+  - {seq: 2, role: markers, filename: assets/KR6j0732_002.markers.yaml, hash: 'sha256:16a824aa3431ea2e5a6d7505659f1c7775911c0704e7fd61726f2e0e979e44bc'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6j0732_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 鋟尊勝陀羅尼經疏敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0732_T_000-mulu-2
+    span:
+    - front
+    - 262
+    - 262
+  label: 令天下僧尼誦尊勝真言宣
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0732_T_000-mulu-3
+    span:
+    - front
+    - 362
+    - 362
+  label: 沙門乘如等狀並勅批
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0732_T_000-mulu-4
+    span:
+    - front
+    - 593
+    - 593
+  label: 沙門慧朗等狀並勅批
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0732_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 21748
+  label: '佛頂尊勝陀羅尼經教跡義記
+
+    卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 18194
+  label: '佛頂尊勝陀羅尼經疏并釋真言
+
+    義卷下'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-1
+    span:
+    - body
+    - 504
+    - 504
+  label: 1 歸敬尊德門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-2
+    span:
+    - body
+    - 1620
+    - 1620
+  label: 2 章表法身門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-3
+    span:
+    - body
+    - 2611
+    - 2611
+  label: 3 淨除惡趣門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-4
+    span:
+    - body
+    - 3275
+    - 3275
+  label: 4 善明灌頂門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-5
+    span:
+    - body
+    - 3944
+    - 3944
+  label: 5 神力加持門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-6
+    span:
+    - body
+    - 4741
+    - 4741
+  label: 6 壽命增長門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-7
+    span:
+    - body
+    - 5345
+    - 5345
+  label: 7 定慧相應門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-8
+    span:
+    - body
+    - 5924
+    - 5924
+  label: 8 金剛供養門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-9
+    span:
+    - body
+    - 6340
+    - 6340
+  label: 9 普證清淨門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0732_T_002-mulu-10
+    span:
+    - body
+    - 7071
+    - 7071
+  label: 10 成就涅槃門
+  type: mulu
+  level: 1
+hash: sha256:691d774edc19d39d679eea4fc969c5d2712aaf90c2aeab19137206a12a9d3dae
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
