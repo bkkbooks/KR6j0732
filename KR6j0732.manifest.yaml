@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0732/v1
 canonical_location: https://kanripo.org/bkk/KR6j0732/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛頂尊勝陀羅尼經教跡義記
   identifiers:
@@ -24,13 +24,13 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0732_000.yaml, hash: 'sha256:21dd8fa14983cad272f228864c3ebba5917abc174220427ef933c34f7679759e'}
-  - {seq: 1, filename: KR6j0732_001.yaml, hash: 'sha256:e8e346aad9499e85333d9fa7c57385badbc4803298fa2e93b61cc22d71276232'}
-  - {seq: 2, filename: KR6j0732_002.yaml, hash: 'sha256:27d30f219ea047f097f7fb3627f8a8964b9f7c080bc087c3f2479883baa4e3b3'}
+  - {seq: 0, filename: KR6j0732_000.yaml, hash: 'sha256:00f9adb784310c58b59aa6a3fb21fd2390e66697a32ae0063a301d868396eae3'}
+  - {seq: 1, filename: KR6j0732_001.yaml, hash: 'sha256:8534697f306fe6ca261047598904e37ac057c0a63fdc21784ca62410b6c02140'}
+  - {seq: 2, filename: KR6j0732_002.yaml, hash: 'sha256:1b0e031e54e9bfed6101c62b102ea0bf3a2be4aa800b95fa39a56036f443b40d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0732_000.markers.yaml, hash: 'sha256:248136240fc292f5c9e09f6422056bd81f7573130cf0b61ff78b651d6cdce39e'}
-  - {seq: 1, role: markers, filename: assets/KR6j0732_001.markers.yaml, hash: 'sha256:a02c24f2ded8148a3c194b38765b86e3b9888240b8d7d53bfbd6d33eb501c24f'}
-  - {seq: 2, role: markers, filename: assets/KR6j0732_002.markers.yaml, hash: 'sha256:e235c2b6b82ad3d38a7cfc4b436424633a39fa6eb1bf03da6802750341533aee'}
+  - {seq: 0, role: markers, filename: assets/KR6j0732_000.markers.yaml, hash: 'sha256:0e5809925d12d8803b9083bd3a8284f605020183372dba6b6f03409a9915f312'}
+  - {seq: 1, role: markers, filename: assets/KR6j0732_001.markers.yaml, hash: 'sha256:5dbca3662d9e862fab1b10ca55a7ff5aebc7a7c1b8c0a80080afa46cfeb4b28e'}
+  - {seq: 2, role: markers, filename: assets/KR6j0732_002.markers.yaml, hash: 'sha256:17cffe9ec7490a94c11618de4786aa04064b3b9a6120fdb0c0a9b83dd809b6e9'}
 table_of_contents:
 - ref:
     seq: 0
@@ -196,4 +196,7 @@ table_of_contents:
   label: 10 成就涅槃門
   type: mulu
   level: 1
-hash: sha256:75aa16073ea5f1aa5c82d6460b896b3d3e32a103737ab1206868f29be0f9356d
+hash: sha256:8794e7c0c243d7537541df67909db0ed653dcca94bbd4b2f92c320b3905e4a0f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
