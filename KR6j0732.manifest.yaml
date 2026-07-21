@@ -24,11 +24,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0732_000.yaml, hash: 'sha256:00f9adb784310c58b59aa6a3fb21fd2390e66697a32ae0063a301d868396eae3'}
+  - {seq: 0, filename: KR6j0732_000.yaml, hash: 'sha256:d75fa5165a566d4be461f1054bead3c778c9f5a859635ef7cdec8be5d41aacf0'}
   - {seq: 1, filename: KR6j0732_001.yaml, hash: 'sha256:8534697f306fe6ca261047598904e37ac057c0a63fdc21784ca62410b6c02140'}
   - {seq: 2, filename: KR6j0732_002.yaml, hash: 'sha256:1b0e031e54e9bfed6101c62b102ea0bf3a2be4aa800b95fa39a56036f443b40d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0732_000.markers.yaml, hash: 'sha256:0e5809925d12d8803b9083bd3a8284f605020183372dba6b6f03409a9915f312'}
+  - {seq: 0, role: markers, filename: assets/KR6j0732_000.markers.yaml, hash: 'sha256:e8d5afea49cf0d0841e173a969f765355a0a5a9f17315595bfeda27bcfc74228'}
   - {seq: 1, role: markers, filename: assets/KR6j0732_001.markers.yaml, hash: 'sha256:5dbca3662d9e862fab1b10ca55a7ff5aebc7a7c1b8c0a80080afa46cfeb4b28e'}
   - {seq: 2, role: markers, filename: assets/KR6j0732_002.markers.yaml, hash: 'sha256:17cffe9ec7490a94c11618de4786aa04064b3b9a6120fdb0c0a9b83dd809b6e9'}
 table_of_contents:
@@ -36,7 +36,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0732_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 鋟尊勝陀羅尼經疏敘
@@ -46,7 +46,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0732_T_000-mulu-2
     span:
-    - front
+    - body
     - 262
     - 262
   label: 令天下僧尼誦尊勝真言宣
@@ -56,7 +56,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0732_T_000-mulu-3
     span:
-    - front
+    - body
     - 362
     - 362
   label: 沙門乘如等狀並勅批
@@ -66,7 +66,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0732_T_000-mulu-4
     span:
-    - front
+    - body
     - 593
     - 593
   label: 沙門慧朗等狀並勅批
@@ -196,7 +196,7 @@ table_of_contents:
   label: 10 成就涅槃門
   type: mulu
   level: 1
-hash: sha256:8794e7c0c243d7537541df67909db0ed653dcca94bbd4b2f92c320b3905e4a0f
+hash: sha256:fe34e0eec97be7decda030439a6805cd616ffcf4b82ebbaac07b8f77a3ccc56a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
